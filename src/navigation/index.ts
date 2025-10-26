@@ -1,0 +1,3 @@
+export {BottomTabNavigator} from './BottomTabNavigator';
+
+
